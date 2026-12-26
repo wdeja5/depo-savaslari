@@ -4,13 +4,9 @@ Unity ile geliştirilen, Türkçe bir depo açık artırma oyunu. Oyuncu kapıs�
 
 > 🚧 **Geliştirme sürüyor.** Bu depo oyunun tanıtım sayfasıdır ve oyun ilerledikçe güncellenecek. Kaynak kodu gizlidir.
 
-| Garaj | Elektronikçi |
-|---|---|
-| ![Garaj](images/ArenaGarage.png) | ![Elektronikçi](images/ArenaElectronics.png) |
-| **Antika Mahzeni** | **Lüks** |
-| ![Antika Mahzeni](images/ArenaAntique.png) | ![Lüks](images/ArenaLuxury.png) |
-
-*Görseller oyundaki dört deponun şu anki sahne çizimleridir. Son çizimler yapılınca ekran görüntüleriyle yenilenecek.*
+| Ana sayfa | Depoya bakış | Mezat |
+|---|---|---|
+| <img src="images/ana-sayfa.png" width="250" alt="Ana sayfa"> | <img src="images/depoya-bakis.png" width="250" alt="El feneriyle depoya bakış"> | <img src="images/mezat.png" width="250" alt="Açık artırma"> |
 
 ## Oynanış
 
@@ -19,6 +15,16 @@ Unity ile geliştirilen, Türkçe bir depo açık artırma oyunu. Oyuncu kapıs�
 3. **Aç:** Kazandığın depodaki eşyaları tek tek ortaya çıkar.
 4. **Değerlendir:** Eşyaları temizle, kasaları aç, uzmana göster.
 5. **Sat:** Alıcılarla pazarlık yap, ligde yüksel.
+
+## Depolar
+
+| Garaj | Elektronikçi |
+|---|---|
+| ![Garaj](images/ArenaGarage.png) | ![Elektronikçi](images/ArenaElectronics.png) |
+| **Antika Mahzeni** | **Lüks** |
+| ![Antika Mahzeni](images/ArenaAntique.png) | ![Lüks](images/ArenaLuxury.png) |
+
+*Şu anki sahne çizimleri. Son çizimler sırada.*
 
 ## Rakipler
 
